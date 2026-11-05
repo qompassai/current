@@ -1,3 +1,8 @@
+---
+origin_lane: qompassai
+content_label: sfw
+---
+
 # Current v1 skeleton — decision and state (2026-10-16)
 
 Decision (Owner, 2026-10-15): rebuild Current from scratch as a small
